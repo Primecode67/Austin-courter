@@ -173,7 +173,7 @@ function App() {
                 element={
                   <LegalPage title="Privacy policy">
                     <p>
-                      This website lets visitors browse the Austin Courter
+                      This website lets visitors browse the AustinVal Interprise
                       collection and contact the business. The phone, WhatsApp
                       and email links open the visitor&apos;s chosen app; a
                       message is only sent if the visitor chooses to send it.
@@ -199,7 +199,7 @@ function App() {
                     <p>
                       Online checkout is not available on this website. Full
                       purchase terms will be provided before online ordering is
-                      enabled. For questions, please contact Austin Courter.
+                      enabled. For questions, please contact AustinVal Interprise.
                     </p>
                   </LegalPage>
                 }

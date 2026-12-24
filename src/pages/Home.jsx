@@ -175,7 +175,7 @@ function Home({ onAdd, favorites, onToggleFavorite }) {
           className="relative z-10 mx-[7%] max-w-2xl py-24 text-white"
         >
           <p className="hero-kicker mb-6 text-[10px] tracking-[0.3em] uppercase sm:text-xs">
-            AUSTIN COURTER · Modern essentials
+            AUSTINVAL INTERPRISE · Modern essentials
           </p>
           <h1 className="font-display text-5xl leading-[0.95] font-light tracking-[0.12em] sm:text-7xl lg:text-8xl">
             <span className="block overflow-hidden">
@@ -238,7 +238,7 @@ function Home({ onAdd, favorites, onToggleFavorite }) {
               <img
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 src={products.find((product) => product.collection === "men").image}
-                alt="Austin Courter men's clothing collection"
+                alt="AustinVal Interprise men's clothing collection"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-black/15 transition-colors group-hover:bg-black/30" />
@@ -256,7 +256,7 @@ function Home({ onAdd, favorites, onToggleFavorite }) {
               <motion.img
                 className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 src={products.find((product) => product.collection === "women").image}
-                alt="Austin Courter women's clothing collection"
+                alt="AustinVal Interprise women's clothing collection"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-black/15 transition-colors group-hover:bg-black/30" />
@@ -404,7 +404,7 @@ function Home({ onAdd, favorites, onToggleFavorite }) {
               Thoughtful pieces for the way you move through the world.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-[#66615b]">
-              Austin Courter is built around ease, versatility and a quieter
+              AustinVal Interprise is built around ease, versatility and a quieter
               approach to personal style. Discover pieces made to feel at home
               in your everyday.
             </p>

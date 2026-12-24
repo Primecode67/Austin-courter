@@ -75,7 +75,7 @@ function HorizontalProductGallery({
       <div className="mb-7 flex items-end justify-between gap-6 sm:mb-9">
         <div>
           <p className="mb-2 text-[10px] tracking-[0.2em] text-[#77736d] uppercase">
-            Austin Courter / 01
+            AustinVal Interprise / 01
           </p>
           <h2
             id="men-gallery-heading"

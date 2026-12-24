@@ -18,10 +18,10 @@ function Navbar({ cartCount, favoriteCount }) {
         <Link
           className="font-display text-[14px] font-medium tracking-[0.17em] sm:text-base"
           to="/"
-          aria-label="Austin Courter home"
+          aria-label="AustinVal Interprise home"
           onClick={closeMenu}
         >
-          AUSTIN COURTER
+          AUSTINVAL INTERPRISE
         </Link>
 
         <motion.nav

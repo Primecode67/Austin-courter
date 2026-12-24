@@ -60,7 +60,7 @@ function ProductDetails({ onAdd }) {
 
         <div className="py-2 md:py-10">
           <p className="mb-3 text-[10px] tracking-[0.18em] text-[#77736d] uppercase">
-            Austin Courter / {product.category}
+            AustinVal Interprise / {product.category}
           </p>
           <h1 className="font-display text-3xl font-light sm:text-4xl">{product.name}</h1>
           <p className="mt-4 text-lg">{formatPrice(product.price)}</p>

@@ -11,7 +11,7 @@ function Wishlist({ favorites, onAdd, onToggleFavorite }) {
     return (
       <section className="px-6 py-24 text-center sm:py-32">
         <p className="mb-3 text-[10px] tracking-[0.2em] text-[#77736d] uppercase">
-          Austin Courter
+          AustinVal Interprise
         </p>
         <h1 className="font-display text-3xl font-light">Your wishlist is empty.</h1>
         <p className="mt-4 text-sm text-[#77736d]">

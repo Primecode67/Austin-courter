@@ -15,7 +15,7 @@ function About() {
             less, made well.
           </h1>
           <p className="mt-7 max-w-lg text-sm leading-7 text-[#66615b]">
-            Austin Courter began with a simple idea: getting dressed should feel
+            AustinVal Interprise began with a simple idea: getting dressed should feel
             effortless. We create modern clothing with clean lines, thoughtful
             details and a sense of ease that stays with you.
           </p>
@@ -24,7 +24,7 @@ function About() {
           <motion.img
             className="aspect-[4/5] h-full w-full object-cover"
             src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85"
-            alt="Model wearing a minimal Austin Courter look"
+            alt="Model wearing a minimal AustinVal Interprise look"
             loading="lazy"
             initial={{ opacity: 0, scale: 1.035 }}
             whileInView={{ opacity: 1, scale: 1 }}

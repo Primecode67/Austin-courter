@@ -101,11 +101,11 @@ function Footer() {
             id="newsletter-heading"
             className="font-display text-3xl font-light tracking-wide sm:text-4xl"
           >
-            JOIN THE AUSTIN COURTER WORLD.
+            JOIN THE AUSTINVAL WORLD.
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-[#77736d]">
             Subscribe for considered updates, new collections and stories from
-            Austin Courter.
+            AustinVal Interprise.
           </p>
 
           <form
@@ -174,7 +174,7 @@ function Footer() {
       <div className="grid gap-10 border-b border-black/10 py-10 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <Link className="font-display text-sm tracking-[0.16em]" to="/">
-            AUSTIN COURTER
+            AUSTINVAL INTERPRISE
           </Link>
           <p className="mt-4 max-w-xs text-xs leading-6 text-[#77736d]">
             Considered pieces for everyday life. Made with intention, designed
@@ -239,7 +239,7 @@ function Footer() {
       </div>
 
       <div className="flex flex-wrap justify-between gap-3 pt-6 text-[10px] text-[#77736d]">
-        <span>© {new Date().getFullYear()} Austin Courter</span>
+        <span>© {new Date().getFullYear()} AustinVal Interprise</span>
         <span>Designed for everyday, made to be kept.</span>
       </div>
     </motion.footer>

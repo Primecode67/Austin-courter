@@ -31,7 +31,7 @@ function Cart({ items, onRemove, onUpdateQuantity }) {
   return (
     <section className="mx-auto max-w-5xl px-[6%] py-12 sm:py-20">
       <p className="mb-3 text-[10px] tracking-[0.2em] text-[#77736d] uppercase">
-        Austin Courter
+        AustinVal Interprise
       </p>
       <h1 className="mb-10 font-display text-3xl font-light sm:text-4xl">
         Your shopping bag

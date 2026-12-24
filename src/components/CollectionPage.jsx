@@ -70,7 +70,7 @@ function CollectionPage({
     <div>
       <section className="bg-cream px-[6%] py-20 text-center sm:py-28">
         <p className="mb-4 text-[10px] tracking-[0.2em] text-[#77736d] uppercase">
-          The Austin Courter collection
+          The AustinVal Interprise collection
         </p>
         <h1 className="font-display text-4xl font-light tracking-[0.12em] sm:text-6xl">
           {title}

@@ -13,6 +13,7 @@ function Men({ onAdd, favorites, onToggleFavorite }) {
       onAdd={onAdd}
       favorites={favorites}
       onToggleFavorite={onToggleFavorite}
+      horizontalGallery
     />
   );
 }

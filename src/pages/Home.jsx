@@ -142,7 +142,7 @@ function Home({ onAdd, favorites, onToggleFavorite }) {
               ref={introNameRef}
               className="inline-block whitespace-nowrap font-display text-[clamp(1.15rem,6vw,3rem)] leading-[1.2] font-semibold tracking-[0.12em]"
             >
-              AUSTIN COURTER
+              AUSTINVAL INTERPRISE
             </span>
           </div>
           <span className="absolute bottom-8 text-[9px] tracking-[0.25em] text-[#77736d] uppercase">

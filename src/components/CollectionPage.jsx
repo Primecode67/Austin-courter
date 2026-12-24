@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import ProductGrid from "./ProductGrid.jsx";
+import HorizontalProductGallery from "./HorizontalProductGallery.jsx";
 
 function CollectionPage({
   title,
@@ -10,6 +11,7 @@ function CollectionPage({
   onAdd,
   onToggleFavorite,
   favorites,
+  horizontalGallery = false,
 }) {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchText, setSearchText] = useState("");
@@ -165,20 +167,29 @@ function CollectionPage({
         </div>
 
         {filteredProducts.length > 0 ? (
-          <motion.div
-            key={`${selectedCategory}-${searchText}-${selectedSize}-${selectedColor}-${sortBy}`}
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.35, ease: "easeOut" }}
-          >
-            <ProductGrid
+          horizontalGallery ? (
+            <HorizontalProductGallery
               products={filteredProducts}
               onAdd={onAdd}
               onToggleFavorite={onToggleFavorite}
               favorites={favorites}
-              className="grid grid-cols-1 gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
             />
-          </motion.div>
+          ) : (
+            <motion.div
+              key={`${selectedCategory}-${searchText}-${selectedSize}-${selectedColor}-${sortBy}`}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.35, ease: "easeOut" }}
+            >
+              <ProductGrid
+                products={filteredProducts}
+                onAdd={onAdd}
+                onToggleFavorite={onToggleFavorite}
+                favorites={favorites}
+                className="grid grid-cols-1 gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+              />
+            </motion.div>
+          )
         ) : (
           <p className="py-16 text-center text-sm text-[#77736d]">
             No pieces match these filters. Try changing your search.
